@@ -1,0 +1,74 @@
+
+# Environment Variables
+
+.env
+.env.*
+*.env
+
+
+# Python Virtual Environments
+
+venv/
+env/
+ENV/
+.venv/
+
+
+# Python Cache & Compiled Files
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+
+# Streamlit
+
+.streamlit/
+
+
+# Jupyter Notebooks
+
+.ipynb_checkpoints/
+
+
+# Logs & Temporary Files
+
+*.log
+*.tmp
+*.swp
+
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+
+# IDE / Editor Files
+
+.vscode/
+.idea/
+
+
+# Build / Distribution
+
+build/
+dist/
+*.egg-info/
+
+# Secrets & Config Files
+
+config.json
+secrets.json
+
+# Google API Credentials (CRITICAL)
+
+credentials.json
+token.json
+
+
+# Audio Files (optional - if generated)
+
+*.wav
+*.mp3

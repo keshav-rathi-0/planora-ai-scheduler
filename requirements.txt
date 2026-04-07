@@ -1,0 +1,12 @@
+# Core
+requests
+python-dotenv
+
+# Google Calendar
+google-api-python-client
+google-auth
+google-auth-oauthlib
+
+# Voice input (optional)
+speechrecognition
+pyaudio
